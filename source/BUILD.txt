@@ -1,0 +1,20 @@
+ColorSearch 17.0.2 (GPL-3.0-only)
+Repository: https://github.com/dnrshtnk/ColorSearch
+Based on ColorGoogle v16.3.0 (https://github.com/joeyandu/ColorGoogle/releases/tag/v16.3.0)
+
+Extract the ColorSearch source ZIP. Install JDK 17 and Android SDK Platform 36.
+Set JAVA_HOME and ANDROID_HOME for your own installation. From the source folder:
+
+    gradlew.bat :app:assembleDebug :app:testDebugUnitTest
+
+The APK is built under app/build/outputs/apk/debug/. Gradle creates or uses your
+local Android debug keystore. To install your build over an existing build,
+Android requires a matching signature. This bundle contains no signing key.
+
+Local changes:
+- Package renamed to com.dnrshtnk.colorsearch, app name set to ColorSearch, custom icons applied.
+- Desktop search targets: Gemini, Google Search, ChatGPT, and Yandex Alice (alice.yandex.ru).
+- Full Russian localization (ru-RU default) alongside English (en-US).
+- System VOICE_INPUT_SETTINGS button & prompt when switching assistants.
+- Display over other apps permission made optional; WirelessRecovery starts on boot independently.
+- Streamlined bottom navigation (icons only, no Support tab) and About page.
